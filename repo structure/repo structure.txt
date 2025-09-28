@@ -1,0 +1,11 @@
+todo-app/
+├─ frontend/
+│  ├─ index.html
+│  ├─ styles.css
+│  └─ script.js
+├─ backend/
+│  ├─ package.json
+│  ├─ server.js
+│  └─ data/
+│     └─ tasks.json  (auto-created; can include `[]`)
+└─ README.md
